@@ -16,8 +16,8 @@
 !$OMP DO SCHEDULE (RUNTIME)
   do j = 1, n2, 2
     do i = 1, m
-      a(i,j  ) = real(i+j  ,kind=8)
-      a(i,j+1) = real(i+j+1,kind=8)
+      a(i,j) = real(i+j, kind=8)
+      a(i,j+1) = real(i+j+1, kind=8)
     end do
   end do
 !$OMP END DO NOWAIT
@@ -25,7 +25,7 @@
 !$OMP SINGLE
   do j = n2+1, n
     do i = 1, m
-      a(i,j) = real(i+j,kind=8)
+      a(i,j) = real(i+j, kind=8)
     end do
   end do
 !$OMP END SINGLE NOWAIT

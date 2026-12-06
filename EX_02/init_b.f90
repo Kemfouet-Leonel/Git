@@ -1,6 +1,6 @@
  SUBROUTINE init_b (b)
 
-  USE mon_module
+ USE mon_module
 
   IMPLICIT NONE
 
@@ -17,8 +17,8 @@
 !$OMP DO SCHEDULE (RUNTIME)
   do j = 1, m2, 2
     do i = 1, n
-      b(i,j  ) = real(i-j  ,kind=8)
-      b(i,j+1) = real(i-j+1,kind=8)
+      b(i,j) = real(i-j, kind=8)
+      b(i,j+1) = real(i-j+1, kind=8)
     end do
   end do
 !$OMP END DO NOWAIT
@@ -26,7 +26,7 @@
 !$OMP SINGLE
   do j = m2+1, m
     do i = 1, n
-      b(i,j) = real(i-j,kind=8)
+      b(i,j) = real(i-j, kind=8)
     end do
   end do
 !$OMP END SINGLE NOWAIT
