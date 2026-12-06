@@ -1,4 +1,4 @@
-### include des options specifiques a l'architecture
+### include des options specifiques a l'architecture ##############
 FC      = ifort
 FFLAGS  = -O3 -pad -opt-prefetch -mp1 -ftz -fpe0 -unroll-aggressive
 LDFLAGS = -O3
