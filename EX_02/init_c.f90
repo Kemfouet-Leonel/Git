@@ -1,16 +1,15 @@
  SUBROUTINE init_c (c)
 
- USE mon_module
- !!! OpenMP
+  USE mon_module
 
- IMPLICIT NONE
+  IMPLICIT NONE
 
 ! Declaration des arguments
- real(kind=8), dimension(m,m), intent(out) :: c
+  real(kind=8), dimension(m,m), intent(out) :: c
 
 ! Declaation des variables locales
- integer  :: i, j
- integer  :: m4
+  integer  :: i, j
+  integer  :: m4
 
 ! Debut du sous-programme
   m4 = ISHFT( ISHFT(m,-2),2)
@@ -34,5 +33,5 @@
   end do
 !$OMP END SINGLE
 
- RETURN
+  RETURN
  END SUBROUTINE init_c

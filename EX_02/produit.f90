@@ -1,8 +1,8 @@
  SUBROUTINE produit (a,b,c)
 
- USE mon_module
- !!! OpenMP
- IMPLICIT NONE
+  USE mon_module
+
+  IMPLICIT NONE
 
 ! Declaration des arguments
   real(kind=8), dimension(m,n), intent(in) :: a
@@ -38,6 +38,6 @@
   end do
 !$OMP END SINGLE
 
- RETURN
+  RETURN
  END SUBROUTINE produit
 

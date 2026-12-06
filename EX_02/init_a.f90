@@ -1,16 +1,15 @@
  SUBROUTINE init_a (a)
- 
- USE mon_module
- !!!!OpenMP
 
- IMPLICIT NONE
+  USE mon_module
+
+  IMPLICIT NONE
 
 ! Declaration des arguments
- real(kind=8), dimension(m,n), intent(out) :: a
+  real(kind=8), dimension(m,n), intent(out) :: a
 
 ! Declaation des variables locales
- integer  :: i, j
- integer  :: n2
+  integer  :: i, j
+  integer  :: n2
 
 ! Debut du sous-programme
   n2 = ISHFT( ISHFT(n,-1),1)
@@ -31,5 +30,5 @@
   end do
 !$OMP END SINGLE NOWAIT
 
- RETURN
+  RETURN
  END SUBROUTINE init_a
