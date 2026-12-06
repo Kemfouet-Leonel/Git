@@ -1,7 +1,7 @@
 program prod_mat
 
 !$ use OMP_LIB
-
+ !!! OpenMp
  use mon_module
 
   implicit none
@@ -17,7 +17,7 @@ program prod_mat
   call MPI_Init (icode)
 
 
-  ! Temps CPU de calcul initial.
+  ! Temps CPU de calcul initial
   call cpu_time(t_cpu_0)
 
   ! Temps elapsed de reference.
