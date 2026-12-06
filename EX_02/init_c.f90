@@ -1,6 +1,7 @@
  SUBROUTINE init_c (c)
 
  USE mon_module
+ !!! OpenMP
 
  IMPLICIT NONE
 
